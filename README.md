@@ -1,6 +1,8 @@
 # AWS-AI-Practitioner
 Learning documents to refer for AWS AI Practitioner Exam preparation AIF-C01
 
+# App Url: 
+https://rahulk32.github.io/AWS-AI-Practitioner/
 # AWS Certified AI Practitioner Course
 This repository contains the learning materials for the AWS Certified AI Practitioner course series. This course is designed to provide comprehensive, day-wise coverage of all the content domains required to pass the certification exam.
 
@@ -26,6 +28,7 @@ Topics include model types, architectures, and the lifecycle of generative model
 Explores the practical use cases and applications of foundation models.
 
 Topics include fine-tuning, prompt engineering, and the integration of FMs into applications.
+
 
 ## Domain 4: Guidelines for Responsible AI (14% of scored content)
 
